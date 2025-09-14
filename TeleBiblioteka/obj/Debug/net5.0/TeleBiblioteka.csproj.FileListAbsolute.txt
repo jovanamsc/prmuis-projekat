@@ -1,0 +1,11 @@
+C:\Users\Korisnik\Desktop\Telepsihologija\TeleBiblioteka\bin\Debug\net5.0\TeleBiblioteka.deps.json
+C:\Users\Korisnik\Desktop\Telepsihologija\TeleBiblioteka\bin\Debug\net5.0\TeleBiblioteka.dll
+C:\Users\Korisnik\Desktop\Telepsihologija\TeleBiblioteka\bin\Debug\net5.0\TeleBiblioteka.pdb
+C:\Users\Korisnik\Desktop\Telepsihologija\TeleBiblioteka\obj\Debug\net5.0\TeleBiblioteka.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Korisnik\Desktop\Telepsihologija\TeleBiblioteka\obj\Debug\net5.0\TeleBiblioteka.AssemblyInfoInputs.cache
+C:\Users\Korisnik\Desktop\Telepsihologija\TeleBiblioteka\obj\Debug\net5.0\TeleBiblioteka.AssemblyInfo.cs
+C:\Users\Korisnik\Desktop\Telepsihologija\TeleBiblioteka\obj\Debug\net5.0\TeleBiblioteka.csproj.CoreCompileInputs.cache
+C:\Users\Korisnik\Desktop\Telepsihologija\TeleBiblioteka\obj\Debug\net5.0\TeleBiblioteka.dll
+C:\Users\Korisnik\Desktop\Telepsihologija\TeleBiblioteka\obj\Debug\net5.0\refint\TeleBiblioteka.dll
+C:\Users\Korisnik\Desktop\Telepsihologija\TeleBiblioteka\obj\Debug\net5.0\TeleBiblioteka.pdb
+C:\Users\Korisnik\Desktop\Telepsihologija\TeleBiblioteka\obj\Debug\net5.0\ref\TeleBiblioteka.dll
