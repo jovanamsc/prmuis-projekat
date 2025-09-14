@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TeleClient")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+db2579df7ac238f1f820f1cdd45a840fa9c56e3e")]
 [assembly: System.Reflection.AssemblyProductAttribute("TeleClient")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TeleClient")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
